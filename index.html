@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cafe Bleu | Pondicherry</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=DM+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#1b130e;--panel:#261a13;--brass:#d4a24c;--text:#f2e8da;--mute:#b9a791;--wa:#25d366}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+h1,h2{font-family:'Fraunces',Georgia,serif;font-weight:600;line-height:1.1}
+.hero{position:relative;min-height:92vh;display:flex;align-items:flex-end;background:linear-gradient(180deg,rgba(27,19,14,.15) 0%,rgba(27,19,14,.55) 55%,var(--bg) 100%),url(8115.jpg) center/cover}
+.hero div{padding:0 22px 48px;max-width:640px}
+.hero h1{font-size:clamp(2.8rem,11vw,5rem);margin-bottom:14px}
+.hero p{color:var(--mute);font-size:1.1rem;margin-bottom:26px}
+.btn{display:inline-block;background:var(--brass);color:#1b130e;padding:14px 26px;border-radius:999px;text-decoration:none;font-weight:500}
+.btn.wa{background:var(--wa);color:#fff}
+section{padding:56px 22px;max-width:960px;margin:auto}
+h2{font-size:2rem;margin-bottom:22px}
+.menu{background:var(--panel);border-radius:20px;padding:10px 22px}
+.item{display:flex;justify-content:space-between;gap:12px;padding:16px 0;border-bottom:1px solid rgba(212,162,76,.22)}
+.item:last-child{border:0}
+.item b{font-weight:500}
+.item small{display:block;color:var(--mute)}
+.item span{color:var(--brass);font-family:'Fraunces',serif;font-size:1.15rem}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.grid img{width:100%;height:100%;object-fit:cover;border-radius:14px;display:block;aspect-ratio:1/1}
+.grid img:first-child{grid-column:span 2;aspect-ratio:16/10}
+.visit{display:grid;gap:10px;color:var(--mute)}
+.visit strong{color:var(--text);font-weight:500}
+footer{text-align:center;color:var(--mute);padding:30px 22px 40px;font-size:.9rem}
+@media(min-width:720px){.grid{grid-template-columns:repeat(4,1fr)}.grid img:first-child{grid-column:span 2;grid-row:span 2;aspect-ratio:auto}}
+</style>
+</head>
+<body>
+
+<header class="hero"><div>
+<h1>Cafe Bleu</h1>
+<p>Brass-tumbler filter coffee, masala chai and fresh biscuits, a few steps from the White Town promenade.</p>
+<a class="btn" href="#menu">See the menu</a>
+</div></header>
+
+<section id="menu">
+<h2>Menu</h2>
+<div class="menu">
+<div class="item"><div><b>Filter Coffee</b><small>Served in a brass tumbler</small></div><span>₹60</span></div>
+<div class="item"><div><b>Masala Chai</b><small>Slow-boiled with ginger and cardamom</small></div><span>₹50</span></div>
+<div class="item"><div><b>Cappuccino</b><small>Double shot, steamed milk</small></div><span>₹120</span></div>
+<div class="item"><div><b>Butter Biscuits</b><small>Baked every morning</small></div><span>₹90</span></div>
+<div class="item"><div><b>Veg Sandwich</b><small>Grilled, with mint chutney</small></div><span>₹150</span></div>
+<div class="item"><div><b>Chocolate Brownie</b><small>Warm, with a cup of tea</small></div><span>₹110</span></div>
+</div>
+</section>
+
+<section>
+<h2>From our tables</h2>
+<div class="grid">
+<img src="8119.jpg" alt="Frothy chai in a red patterned cup">
+<img src="8116.jpg" alt="Tea being poured into a white cup">
+<img src="8117.jpg" alt="Two cups of tea with cookies">
+<img src="8118.jpg" alt="Stacks of biscuits with milk tea">
+</div>
+</section>
+
+<section>
+<h2>Visit us</h2>
+<div class="visit">
+<p><strong>12, Rue Suffren, White Town, Pondicherry</strong></p>
+<p>Open every day, 8 AM to 9 PM</p>
+<p><a class="btn wa" href="https://wa.me/919943223052">Order on WhatsApp</a></p>
+</div>
+</section>
+
+<footer>Website by Akesh</footer>
+</body>
+</html>
